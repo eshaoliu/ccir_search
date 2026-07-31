@@ -1,0 +1,7 @@
+compute_environment:
+  num_machines: 1
+  num_processes: 4
+distributed_type: MULTI_GPU
+gpu_ids: all
+mixed_precision: bf16
+use_cpu: false
